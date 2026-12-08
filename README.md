@@ -1,4 +1,8 @@
 # adventofcode
+
+Layout: one folder per year (`2023/`, `2024/`, ...), each with `dayN.rb` and a `data/` folder. Run from inside the year folder, e.g. `cd 2023 && ruby day1.rb`.
+
+## 2023
 As every year I'm trying to do the [advent of code](https://adventofcode.com/) but this time I'm challenging Lille SUP English EMSE students !
 
 I usually give up around the middle of the event ; let's see how far we can go :-)
